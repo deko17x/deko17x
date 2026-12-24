@@ -16,6 +16,8 @@
 
 **[⬇️ 下载最新版 Releases](https://github.com/deko17x/XiaoBaPet/releases/latest)** · **[查看源码与文档](https://github.com/deko17x/XiaoBaPet)**
 
+喜欢这只小八的话，欢迎去仓库右上角顺手点一颗 **⭐ Star** 支持一下 🐾
+
 <!-- 后续如果想挂社媒账号，可取消注释并填入链接：
 ## 找我玩
 - 小红书：你的小红书昵称
